@@ -1,9 +1,42 @@
 {
+  "wallpaper": "https://wallpaper-1tg.pages.dev/",
   "sites": [
     {
-      "name": "GitHub聚合代理",
+      "name": "GitHub聚合代理（45源竞速）",
       "url": "https://vod-proxy.878625677.workers.dev/vod",
       "type": 0
+    }
+  ],
+  "lives": [
+    {
+      "name": "TVBox直播",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/tvboxtv.txt"
+    },
+    {
+      "name": "精选直播",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/tvlive.txt"
+    },
+    {
+      "name": "直播集合",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/zb.txt"
+    },
+    {
+      "name": "ITV",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/ITV.txt"
+    },
+    {
+      "name": "常用频道",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/list.txt"
+    },
+    {
+      "name": "广播电台",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/radio.txt"
     }
   ]
 }
