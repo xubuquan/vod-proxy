@@ -1,0 +1,9 @@
+name = "vod-proxy"
+main = "worker.js"
+compatibility_date = "2026-12-07"
+workers_dev = true
+
+# 可选：填你的 GitHub raw 地址，让 Worker 自动读取巡检后的最新源列表。
+# 留空则使用 worker.js 内嵌的 FALLBACK_SOURCES。
+[vars]
+SOURCES_URL = ""
