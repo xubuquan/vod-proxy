@@ -1,0 +1,15 @@
+{
+  "sites": [
+    {
+      "name": "内网穿透聚合代理（45源竞速）",
+      "type": 0,
+      "api": "http://127.0.0.1:8080/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "key": "内网穿透聚合代理45源竞速"
+    }
+  ],
+  "lives": [],
+  "spider": "https://passengers-stylus-springer-essay.trycloudflare.com/tvbox/jar/custom_spider.jar;md5;41c87635d7592069884a5dafa12acabe"
+}

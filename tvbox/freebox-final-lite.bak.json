@@ -1,0 +1,87 @@
+{
+  "sites": [
+    {
+      "key": "agg",
+      "name": "聚合代理45源",
+      "type": 0,
+      "api": "https://passengers-stylus-springer-essay.trycloudflare.com/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "hhzy",
+      "name": "hhzy",
+      "type": 0,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "lzi",
+      "name": "lzi",
+      "type": 0,
+      "api": "https://lzizy1.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "jszy",
+      "name": "jszy",
+      "type": 0,
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "guangsu",
+      "name": "guangsu",
+      "type": 0,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "jacloud",
+      "name": "jacloud",
+      "type": 0,
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "apibdzy",
+      "name": "apibdzy",
+      "type": 0,
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ],
+  "lives": [
+    {
+      "key": "live_tvbox",
+      "name": "TVBox直播",
+      "type": 0,
+      "url": "https://passengers-stylus-springer-essay.trycloudflare.com/lives/tvboxtv.txt"
+    },
+    {
+      "key": "live_best",
+      "name": "精选直播",
+      "type": 0,
+      "url": "https://passengers-stylus-springer-essay.trycloudflare.com/lives/tvlive.txt"
+    },
+    {
+      "key": "live_zb",
+      "name": "直播zb",
+      "type": 0,
+      "url": "https://passengers-stylus-springer-essay.trycloudflare.com/lives/zb.txt"
+    }
+  ]
+}

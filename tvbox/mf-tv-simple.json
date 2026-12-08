@@ -1,0 +1,21 @@
+{
+  "wallpaper": "https://wallpaper-1tg.pages.dev/",
+  "sites": [
+    {
+      "key": "聚合代理45源竞速",
+      "name": "聚合代理（45源竞速）",
+      "type": 0,
+      "api": "https://passengers-stylus-springer-essay.trycloudflare.com/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ],
+  "lives": [
+    {"name": "TVBox直播", "type": 0, "url": "https://xubuquan.github.io/vod-proxy/lives/tvboxtv.txt"},
+    {"name": "电视直播", "type": 0, "url": "https://xubuquan.github.io/vod-proxy/lives/tvlive.txt"},
+    {"name": "直播源", "type": 0, "url": "https://xubuquan.github.io/vod-proxy/lives/zb.txt"},
+    {"name": "ITV", "type": 0, "url": "https://xubuquan.github.io/vod-proxy/lives/ITV.txt"},
+    {"name": "广播", "type": 0, "url": "https://xubuquan.github.io/vod-proxy/lives/radio.txt"}
+  ]
+}

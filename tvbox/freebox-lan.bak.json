@@ -1,0 +1,84 @@
+{
+  "sites": [
+    {
+      "key": "agg",
+      "name": "聚合代理",
+      "type": 0,
+      "api": "http://172.20.102.15:8080/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hhzy",
+      "name": "hhzy",
+      "type": 0,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lzi",
+      "name": "lzi",
+      "type": 0,
+      "api": "https://lzizy1.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jszy",
+      "name": "jszy",
+      "type": 0,
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "guangsu",
+      "name": "guangsu",
+      "type": 0,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jacloud",
+      "name": "jacloud",
+      "type": 0,
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "apibdzy",
+      "name": "apibdzy",
+      "type": 0,
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "lives": [
+    {
+      "name": "TVBox直播",
+      "type": 0,
+      "url": "http://172.20.102.15:8080/lives/tvboxtv.txt"
+    },
+    {
+      "name": "精选直播",
+      "type": 0,
+      "url": "http://172.20.102.15:8080/lives/tvlive.txt"
+    },
+    {
+      "name": "zb",
+      "type": 0,
+      "url": "http://172.20.102.15:8080/lives/zb.txt"
+    }
+  ]
+}
