@@ -1,0 +1,97 @@
+{
+  "wallpaper": "https://wallpaper-1tg.pages.dev/",
+  "sites": [
+    {
+      "name": "影视|建安",
+      "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "type": 0
+    },
+    {
+      "name": "豪华资源",
+      "url": "https://hhzyapi.com/api.php/provide/vod",
+      "type": 0
+    },
+    {
+      "name": "zeqaht",
+      "url": "https://api.zeqaht.com/api.php/provide/vod",
+      "type": 0
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod",
+      "type": 0
+    },
+    {
+      "name": "极速资源",
+      "url": "https://jszyapi.com/api.php/provide/vod",
+      "type": 0
+    },
+    {
+      "name": "百度采集",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "type": 0
+    },
+    {
+      "name": "金鹰资源",
+      "url": "https://jinyingzy.com/provide/vod",
+      "type": 0
+    },
+    {
+      "name": "ddapi",
+      "url": "https://api.ddapi.cc/api.php/provide/vod",
+      "type": 0
+    },
+    {
+      "name": "量子资源",
+      "url": "https://lzizy1.com/api.php/provide/vod",
+      "type": 0
+    }
+  ],
+  "lives": [
+    {
+      "name": "TVBox直播",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/tvboxtv.txt"
+    },
+    {
+      "name": "精选直播",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/tvlive.txt"
+    },
+    {
+      "name": "直播集合",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/zb.txt"
+    },
+    {
+      "name": "ITV",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/ITV.txt"
+    },
+    {
+      "name": "常用频道",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/list.txt"
+    },
+    {
+      "name": "广播电台",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/radio.txt"
+    },
+    {
+      "name": "成人直播·listx(m3u)",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/listx.m3u"
+    },
+    {
+      "name": "成人直播·listx(txt)",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/listx.txt"
+    },
+    {
+      "name": "成人直播·livex(m3u)",
+      "type": 0,
+      "url": "https://xubuquan.github.io/vod-proxy/lives/livex.m3u"
+    }
+  ]
+}
