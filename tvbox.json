@@ -5,47 +5,56 @@
     {
       "name": "影视|建安",
       "url": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
-      "type": 0
+      "type": 0,
+      "key": "src1"
     },
     {
       "name": "豪华资源",
       "url": "https://hhzyapi.com/api.php/provide/vod",
-      "type": 0
+      "type": 0,
+      "key": "src2"
     },
     {
       "name": "zeqaht",
       "url": "https://api.zeqaht.com/api.php/provide/vod",
-      "type": 0
+      "type": 0,
+      "key": "src3"
     },
     {
       "name": "光速资源",
       "url": "https://api.guangsuapi.com/api.php/provide/vod",
-      "type": 0
+      "type": 0,
+      "key": "src4"
     },
     {
       "name": "极速资源",
       "url": "https://jszyapi.com/api.php/provide/vod",
-      "type": 0
+      "type": 0,
+      "key": "src5"
     },
     {
       "name": "百度采集",
       "url": "https://api.apibdzy.com/api.php/provide/vod",
-      "type": 0
+      "type": 0,
+      "key": "src6"
     },
     {
       "name": "金鹰资源",
       "url": "https://jinyingzy.com/provide/vod",
-      "type": 0
+      "type": 0,
+      "key": "src7"
     },
     {
       "name": "ddapi",
       "url": "https://api.ddapi.cc/api.php/provide/vod",
-      "type": 0
+      "type": 0,
+      "key": "src8"
     },
     {
       "name": "量子资源",
       "url": "https://lzizy1.com/api.php/provide/vod",
-      "type": 0
+      "type": 0,
+      "key": "src9"
     },
     {
       "key": "豆",
